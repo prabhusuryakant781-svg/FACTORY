@@ -73,10 +73,6 @@ export default function LoginPage() {
             </span>
           </div>
         </div>
-        <div className="hidden sm:flex items-center gap-gutter-sm px-3 py-1.5 rounded-full bg-card-surface border border-outline-variant shadow-sm">
-          <span className="w-2 h-2 rounded-full bg-warm-mocha" aria-hidden="true" />
-          <span className="font-mono text-mono-md text-on-card-surface">REACT · SPRING BOOT · MYSQL</span>
-        </div>
       </header>
 
       {/* Centered Auth & Registration Card */}

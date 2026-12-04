@@ -13,7 +13,7 @@ async function request(path, options = {}) {
     });
   } catch (err) {
     throw new Error(
-      `Unable to reach the factory backend at ${API_BASE}. Make sure the Spring Boot server and MySQL are running.`
+      `Unable to reach the factory backend at ${API_BASE}. Make sure the backend server is running.`
     );
   }
 

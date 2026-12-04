@@ -1,3 +1,6 @@
+
+
+
 # Dependencies
 node_modules/
 frontend/node_modules/
@@ -8,6 +11,7 @@ dist-ssr/
 frontend/dist/
 frontend/dist-ssr/
 backend/target/
+backend/.demo-db/
 backend/.mvn/wrapper/maven-wrapper.jar
 
 # Local environment & editor files
